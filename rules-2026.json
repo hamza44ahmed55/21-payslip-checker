@@ -1,0 +1,97 @@
+{
+  "name": "Egypt payroll rules for a private-sector employee",
+  "as_of": "2026-01-01",
+  "currency": "EGP",
+  "rounding": "half_up",
+  "personal_exemption_annual": "20000.00",
+  "insurance": {
+    "employee_rate": "0.11",
+    "on": "basic",
+    "min_monthly_wage": "2700.00",
+    "max_monthly_wage": "16700.00"
+  },
+  "brackets": [
+    {
+      "up_to": "40000.00",
+      "rate": "0"
+    },
+    {
+      "up_to": "55000.00",
+      "rate": "0.10"
+    },
+    {
+      "up_to": "70000.00",
+      "rate": "0.15"
+    },
+    {
+      "up_to": "200000.00",
+      "rate": "0.20"
+    },
+    {
+      "up_to": "400000.00",
+      "rate": "0.225"
+    },
+    {
+      "up_to": "1200000.00",
+      "rate": "0.25"
+    },
+    {
+      "up_to": null,
+      "rate": "0.275"
+    }
+  ],
+  "sources": [
+    {
+      "what": "income tax brackets and the raised zero-rated band",
+      "source": "Deloitte Middle East, on Law No. 7 of 2024 amending Law No. 91 of 2005",
+      "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/amendment-to-tax-brackets-and-annual-personal-exemption.html",
+      "read": "2026-12-28"
+    },
+    {
+      "what": "annual personal exemption of 20,000",
+      "source": "Deloitte Middle East, same amendment",
+      "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/amendment-to-tax-brackets-and-annual-personal-exemption.html",
+      "read": "2026-12-28"
+    },
+    {
+      "what": "employee insurance at 11% of the insured wage",
+      "source": "PwC Worldwide Tax Summaries, Egypt, other taxes",
+      "url": "https://taxsummaries.pwc.com/egypt/individual/other-taxes",
+      "read": "2026-12-28"
+    },
+    {
+      "what": "insured wage limits from 1 January 2026: 2,700 to 16,700 a month",
+      "source": "BDO Global, on the National Social Insurance Authority announcement",
+      "url": "https://www.bdo.global/en-gb/insights/tax/expatriate-tax/egypt-maximum-and-minimum-salaries-subject-to-social-insurance-increased",
+      "read": "2026-12-28"
+    },
+    {
+      "what": "the low brackets are withdrawn in steps above 600,000 a year",
+      "source": "Deloitte Middle East, the same table of Law No. 7 of 2024",
+      "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/amendment-to-tax-brackets-and-annual-personal-exemption.html",
+      "read": "2026-12-28"
+    }
+  ],
+  "withdraw": [
+    {
+      "over": "600000.00",
+      "brackets": 1
+    },
+    {
+      "over": "700000.00",
+      "brackets": 2
+    },
+    {
+      "over": "800000.00",
+      "brackets": 3
+    },
+    {
+      "over": "900000.00",
+      "brackets": 4
+    },
+    {
+      "over": "1200000.00",
+      "brackets": 5
+    }
+  ]
+}
