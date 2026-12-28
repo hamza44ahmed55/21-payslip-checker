@@ -1,0 +1,16 @@
+{
+  "employee": "Synthetic Employee A",
+  "period": "2026-03",
+  "currency": "EGP",
+  "basic": "12000.00",
+  "allowances": {
+    "housing": "1500.00",
+    "transport": "600.00"
+  },
+  "printed": {
+    "gross": "14100.00",
+    "insurance": "1080.00",
+    "tax": "1416.50",
+    "net": "11603.50"
+  }
+}
